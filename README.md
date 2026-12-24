@@ -14,10 +14,9 @@ I focus on ASIC and SoC design verification. During my internship at XgenSilicon
 | Project | Focus |
 |---|---|
 | GPU-accelerated CFAR target detection | CUDA kernels, CPU/GPU correctness comparison, performance profiling |
+| Real-time air quality monitor | STM32, FreeRTOS, sensor interfaces and synchronization |
 | I2C multi-bus controller verification | SystemVerilog layered testbench, assertions and coverage |
 | 4 × 4 DRAM design and verification | 1T1C memory, sensing, read/write and refresh |
-| Real-time air quality monitor | STM32, FreeRTOS, sensor interfaces and synchronization |
-| FPGA random-number generator | Verilog RTL, UART, Xilinx Vivado |
 | Superscalar cache performance analysis | Computer architecture, SPEC2000, memory hierarchy |
 
 I am interested in entry-level roles in ASIC/SoC verification, VLSI circuit verification, and embedded firmware engineering.
