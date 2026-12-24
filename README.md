@@ -9,7 +9,7 @@ I focus on ASIC and SoC design verification. During my internship at XgenSilicon
 - **Embedded systems:** C/C++, STM32, FreeRTOS, SPI, I2C and UART.
 - **Parallel computing:** C++, CUDA, OpenMP, Python, CPU/GPU profiling.
 
-## Selected academic projects
+## Academic projects
 
 | Project | Focus |
 |---|---|
