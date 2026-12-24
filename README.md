@@ -9,12 +9,15 @@ I focus on ASIC and SoC design verification. During my internship at XgenSilicon
 - **Embedded systems:** C/C++, STM32, FreeRTOS, SPI, I2C and UART.
 - **Parallel computing:** C++, CUDA, OpenMP, Python, CPU/GPU profiling.
 
-## Academic projects
+## Public projects
+
+- [GPU-accelerated CFAR detection](https://github.com/siddukarra-gif/cfar-gpu) — Compare CPU and CUDA implementations against a reference detector. The 2048 × 2048 OS-CFAR benchmark recorded 40.8 ms on CUDA versus 4,404 ms sequentially, including GPU transfers.
+- [STM32 air quality monitor](https://github.com/siddukarra-gif/stm32-freertos-air-quality-monitor) — I led Team Chipspire on a FreeRTOS sensor and display project. The repository documents the firmware and its integration limits.
+
+## Additional academic work
 
 | Project | Focus |
 |---|---|
-| GPU-accelerated CFAR target detection | CUDA kernels, CPU/GPU correctness comparison, performance profiling |
-| Real-time air quality monitor | STM32, FreeRTOS, sensor interfaces and synchronization |
 | I2C multi-bus controller verification | SystemVerilog layered testbench, assertions and coverage |
 | 4 × 4 DRAM design and verification | 1T1C memory, sensing, read/write and refresh |
 | Superscalar cache performance analysis | Computer architecture, SPEC2000, memory hierarchy |
